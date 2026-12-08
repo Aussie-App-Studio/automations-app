@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Automations</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #334155;
+      --subtle: #64748b;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --callout-bg: #eff6ff;
+      --callout-border: #bfdbfe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --subtle: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --callout-bg: #172554;
+        --callout-border: #1e40af;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.85rem; line-height: 1.25; }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta { color: var(--subtle); font-size: 0.92rem; margin-bottom: 20px; }
+    .callout {
+      background: var(--callout-bg);
+      border: 1px solid var(--callout-border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+    }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 2px 5px;
+      border-radius: 4px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Privacy Policy — Automations</h1>
+    <div class="meta">Effective Date: December 8, 2026 &middot; Publisher: Aussie App Studio</div>
+
+    <div class="callout">
+      <strong>Short version:</strong> Automations runs 100% locally on your Windows PC. It makes <strong>zero internet requests</strong>, collects <strong>no personal data</strong>, has <strong>no analytics or telemetry</strong>, and uses <strong>zero RAM or CPU</strong> when closed.
+    </div>
+
+    <h2>1. Data We Collect</h2>
+    <p>
+      <strong>None.</strong> Automations does not collect, transmit, store remotely, or share any personal information, usage telemetry, crash reports, or task details.
+    </p>
+
+    <h2>2. How Automations Works Locally</h2>
+    <ul>
+      <li><strong>Windows Task Scheduler Only:</strong> Automations is a clean visual interface for Windows' built-in Task Scheduler. When you open the app, it reads your local scheduled tasks and lets you run, stop, enable, disable, create, or delete them.</li>
+      <li><strong>Zero Background Process:</strong> Automations does not run a background daemon or tray service. When you close the window, the app exits completely. Any scheduled automations you enable are run directly by Windows Task Scheduler on the schedule you choose.</li>
+      <li><strong>No Network Access:</strong> The Automations app itself opens no network sockets and sends no HTTP or telemetry traffic. (Optional bundled scripts you choose to enable—such as Weekly Winget Updates—use Windows' built-in tools directly.)</li>
+    </ul>
+
+    <h2>3. Local System Access</h2>
+    <ul>
+      <li><strong>Task Scheduler &amp; Scripts:</strong> Automations interacts with local Windows Scheduled Tasks and optional PowerShell scripts stored in <code>%LOCALAPPDATA%\Automations\scripts\</code>.</li>
+      <li><strong>Optional Administrator Elevation:</strong> Some system-level tasks require Administrator privileges to modify or delete. Automations only requests elevation when you explicitly click <strong>Relaunch as Admin</strong>.</li>
+      <li><strong>No Keylogging or Tracking:</strong> Optional smart-pause scripts (such as pausing Teams or Viber only when idle) check locally whether a window is focused or a microphone is active—no keystrokes, screen contents, audio, or personal data are ever recorded.</li>
+    </ul>
+
+    <h2>4. Local Storage, Retention &amp; Deletion</h2>
+    <p>
+      Automations stores its executable and any optional scripts or logs locally in <code>%LOCALAPPDATA%\Automations\</code>. If you enable the optional local settings backup script, backups are saved locally to <code>Documents\My PC Backups\</code>.
+    </p>
+    <ul>
+      <li>You can delete <code>%LOCALAPPDATA%\Automations\</code> at any time to permanently remove all local app files.</li>
+      <li>No data is ever stored on any external server.</li>
+    </ul>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Automations does not knowingly collect any personal information from anyone, including children under 13 (or the equivalent minimum age in your jurisdiction), because the app collects no personal data at all.
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      If we update this Privacy Policy, the revised version and updated effective date will be published on this page.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      Questions about this Privacy Policy can be directed to <strong>Aussie App Studio</strong>:<br />
+      Email: <a href="mailto:aussieappstudio@gmail.com">aussieappstudio@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
